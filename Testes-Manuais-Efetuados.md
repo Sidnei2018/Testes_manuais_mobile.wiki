@@ -1,1 +1,0 @@
-# Testes manuais de aplicação mobile
